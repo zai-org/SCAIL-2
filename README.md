@@ -11,7 +11,7 @@
   <a href="https://teal024.github.io/SCAIL-2/">
     <img src="https://img.shields.io/badge/Project%20Page-SCAIL--2-green" alt="Project Page">
   </a>
-  <a href="#datasets">
+  <a href="https://huggingface.co/datasets/wenhaoyan77/SCAIL2-MotionPair-60K-OSS">
     <img src="https://img.shields.io/badge/Datasets-MotionPair-blue" alt="Datasets">
   </a>
 </div>
@@ -26,6 +26,8 @@ This repository contains the official implementation code of SCAIL-2: Unifying C
 </p>
 
 ## 📰 News
+- **2026.12.20**: 🤗 A large subset of MotionPair-60K released on [Hugging Face](https://huggingface.co/datasets/wenhaoyan77/SCAIL2-MotionPair-60K-OSS).
+- **2026.12.01**: 🎉 SCAIL-2 has been accepted by [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)!
 - **2026.08.06**: 🔥 Training code released! See [Training](#training) and the [`sat-scail2`](https://github.com/zai-org/SCAIL-2/tree/sat-scail2) branch. A VRAM-friendly version is available [here](https://github.com/fengjia-guo/SCAIL-2-Tuner). 
 - **2026.07.15**: 🔥 [Relighting LoRA](https://huggingface.co/zai-org/SCAIL-2/blob/main/model/relighting-lora.pt) for replacement mode released!
 - **2026.06.17**: 🎉 Multi-reference support landed in [ComfyUI](https://github.com/Comfy-Org/ComfyUI/pull/14509).
@@ -489,7 +491,7 @@ bash scripts/train_mpi_14Bsc_xc_latent_fsdp_example.sh
 <a id="datasets"></a>
 
 ## 🗃️ Datasets
-We provide a large subset of the **MotionPair** dataset used to train SCAIL-2. To request access, please [fill out this form](https://docs.google.com/forms/d/e/1FAIpQLSfZjC0fZmiYFYHg90_79Yl45ipQLfR8ZhOAahOs19nO8nMvxA/viewform?usp=sharing&ouid=108574921907991336711) and agree to the terms of use. If you have not received a reply within a week after submitting the form, feel free to follow up at teal024@foxmail.com.
+We provide a large subset of the **MotionPair-60K** dataset used to train SCAIL-2. Download it from [Hugging Face](https://huggingface.co/datasets/wenhaoyan77/SCAIL2-MotionPair-60K-OSS). 
 
 
 ## ✨ Acknowledgements
